@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Hira-Smart-Health/.github/main/profile/logo.png" alt="Hira Smart Health | هوشمند سلامت هیرا" width="200">
+</p>
+
 <div align="center">
 
 # Hira Smart Health (Hira Health AI)
