@@ -24,7 +24,7 @@
 
 اینجا پروژه‌ها و مستنداتی را می‌گذاریم که برای انتشار عمومی آماده باشند. محتوای آموزشی هیرا جایگزین نظر متخصص، تشخیص یا درمان نیست.
 
-**ارتباط با هیرا:** [اینستاگرام](https://www.instagram.com/hira_health_ai/) · [ایمیل](mailto:hirahealthai@gmail.com)
+**ارتباط با هیرا:** [وب‌سایت رسمی](https://hira-smart-health.github.io/) · [تلگرام](https://t.me/hira_health_ai) · [اینستاگرام](https://www.instagram.com/hira_health_ai/) · [ایمیل](mailto:hirahealthai@gmail.com)
 
 </div>
 
@@ -42,4 +42,4 @@
 
 We use this GitHub page to share projects and documentation when they are ready for public release. Our educational content is not a substitute for professional medical advice, diagnosis, or treatment.
 
-**Contact:** [Instagram](https://www.instagram.com/hira_health_ai/) · [Email](mailto:hirahealthai@gmail.com)
+**Contact:** [Official website](https://hira-smart-health.github.io/) · [Telegram](https://t.me/hira_health_ai) · [Instagram](https://www.instagram.com/hira_health_ai/) · [Email](mailto:hirahealthai@gmail.com)
